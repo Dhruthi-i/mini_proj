@@ -151,7 +151,7 @@ st.markdown("### Speak → Get Text | Type → Hear Speech (AI-powered)")
 # ---------- LOAD WHISPER MODEL ----------
 @st.cache_resource
 def load_model():
-    return whisper.load_model("base")
+    return whisper.load_model("tiny")  # faster loading for Streamlit Cloud
 
 model = load_model()
 
@@ -159,7 +159,7 @@ model = load_model()
 st.markdown("<div class='section'>", unsafe_allow_html=True)
 st.subheader("🎤 Speech → Text")
 
-# ---- File Upload (Main Input) ----
+# ---- File Upload ----
 audio_file = st.file_uploader("🎧 Upload your speech (.wav, .mp3, .m4a):", type=["wav", "mp3", "m4a"])
 if audio_file is not None:
     with tempfile.NamedTemporaryFile(delete=False, suffix=".wav") as tmp:
