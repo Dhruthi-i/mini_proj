@@ -1,9 +1,5 @@
 streamlit==1.50.0
 openai-whisper==1.1.10
-torch==2.2.0
-numpy
-soundfile
-gTTS
-
-
-
+gTTS==2.5.4
+numpy==2.3.3
+soundfile==0.13.1
