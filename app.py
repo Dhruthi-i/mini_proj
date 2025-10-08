@@ -151,7 +151,7 @@ st.markdown("### Speak → Get Text | Type → Hear Speech (AI-powered)")
 # ---------- LOAD WHISPER MODEL ----------
 @st.cache_resource
 def load_model():
-    return whisper.load_model("tiny")  # faster loading for Streamlit Cloud
+    return whisper.load_model("tiny")  # use tiny for fast deployment
 
 model = load_model()
 

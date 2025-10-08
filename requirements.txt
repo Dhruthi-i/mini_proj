@@ -1,18 +1,18 @@
 # Web UI
-streamlit==1.28.0
+streamlit==1.50.0
 
-# Speech-to-Text AI
-whisper==20230314
+# OpenAI Whisper for speech-to-text
+openai-whisper==20230314
 
 # Text-to-Speech
 gTTS==2.3.2
 
 # Audio processing
 numpy==1.26.0
-soundfile==0.12.1
+soundfile==0.13.1
 
-# Required by Whisper
+# PyTorch backend for Whisper
 torch==2.3.1
 
-# Optional: HTTP requests (needed for Whisper to download models)
+# Optional: HTTP requests
 requests==2.32.4
